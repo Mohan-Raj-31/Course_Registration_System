@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   <title>Enrolled Students</title>
+<link rel="stylesheet" href="style.css">
+<script type="text/javascript" src="myscript.js"></script>
+</head>
+<body id="enrollBody">
+   <div class="availCourseTable">
+      <h1>Enrolled Students</h1>
+      <table border="1" align="center" >
+      <tr>
+         <th width="67">Id</th>
+         <th width="150">Name</th>
+         <th width="250">email Id</th>
+         <th width="150">course Name</th>
+      </tr>
+
+      <tbody id="enrolledTable" align="center"></tbody>
+   </table>
+   </div>
+   
+   <script type="text/javascript">
+      window.onload = function(){
+         showEnrolledStudents();
+      }
+   </script>
+
+</body>
+</html>

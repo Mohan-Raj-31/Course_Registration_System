@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Register a Course</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body id="registerBody">
+    <div class="registerCourse">
+
+        <h1>Kickstart with an exciting Course</h1>
+        <center>
+        <form action="http://localhost:8080/courses/register" method="post">
+        <label for="name">Enter Your Name:</label><br>
+        <input type="text" name="name"><br><br>
+
+        <label for="name">Enter Your Email Id:</label><br>
+        <input type="email" name="emailId"><br><br>
+
+        <label for="name">Enter Your Name:</label><br>
+        <select name="courseName" id="EnteredCourse">
+            <option value="Java Essentials">Java Essentials</option>
+            <option value="Python for ML">Python for ML</option>
+            <option value="Spring Boot">Spring Boot</option>
+            <option value="Data Analyst">Data Analyst</option>
+        </select>
+        <br><br>
+        <button type="submit">Submit</button>
+        </form>
+        </center>
+    
+    </div>
+    
+</body>
+</html>

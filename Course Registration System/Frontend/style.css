@@ -1,0 +1,116 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+
+#indexBody{
+    font-family:Arial, Helvetica, sans-serif;
+    margin-top: 12;
+    text-align: center;
+    background-color: rgb(237, 235, 235);
+}
+
+.courseRegSys h1{
+    color:aqua;
+    background-color:black ;
+    padding: 15px;
+    width: 45%;
+    margin-left: 27%;
+}
+
+.courseRegSys button{
+    background-color: rgb(146, 240, 255);
+    border: 5px solid rgb(0, 0, 0);
+    padding: 25px 25px;
+    border-radius: 15px;
+    margin: 5px;
+    margin-top: 30px;
+    width: 14%;
+    font-size:large;
+    font-weight: bold;
+}
+
+.courseRegSys button:hover{
+    background-color: rgb(28, 214, 243);
+}
+
+#registerBody{
+    background-color: black;
+    text-align: center;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+.registerCourse{
+    margin-top: 20px;
+}
+
+.registerCourse center form{
+    background-color: rgb(229, 242, 254);
+    width: 470px;
+    padding: 20px;
+    margin: auto;
+}
+
+.registerCourse h1{
+    background-color: rgb(0, 0, 0);
+    color: rgb(242, 255, 0);
+    padding:10px;
+    margin: 5px;
+}
+
+.registerCourse input,select,button{
+    width:90%;
+    padding: 10px;
+    margin:10px;
+}
+
+.registerCourse button{
+    background-color: rgb(2, 168, 2);
+    color: rgb(255, 255, 255);
+    font-weight: bold;
+    font-size: medium;
+    cursor: pointer;
+    border: 2px solid black;
+}
+
+.registerCourse button:hover{
+    background-color: rgb(1, 119, 1);
+}
+
+#availCourseBody{
+    text-align: center;
+    font-family:Arial, Helvetica, sans-serif;
+    background-color: rgb(240, 240, 240);
+}
+
+.availCourseTable table{
+    text-align: center;
+    margin-left: 27%;
+    margin-top: 30px;
+    background-color: rgb(0, 0, 0);
+}
+
+.availCourseTable h1{
+    color:aqua;
+    background-color:black ;
+    padding: 15px;
+    
+}
+
+.availCourseTable table th{
+    padding: 7px;
+    background-color: rgb(129, 255, 242);
+}
+
+.availCourseTable table td{
+    padding: 7px;
+    background-color: rgb(234, 253, 251);
+}
+
+#enrollBody{
+    text-align: center;
+    font-family:Arial, Helvetica, sans-serif;
+    background-color: rgb(239, 237, 237);
+}
+
+

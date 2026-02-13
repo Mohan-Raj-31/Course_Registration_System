@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   <title>Available Courses</title>
+<link rel="stylesheet" href="style.css">
+<script type="text/javascript" src="myscript.js"></script>
+</head>
+<body id="availCourseBody">
+   <div class="availCourseTable">
+      <h1>Available Courses</h1>
+      <table border="1" align="center" >
+      <tr>
+         <th width="120">Course Id</th>
+         <th width="180">Course Name</th>
+         <th width="150">Trainer</th>
+         <th width="170">Duration in weeks</th>
+      </tr>
+
+      <tbody id="courseTable" align="center"></tbody>
+   </table>
+   </div>
+   
+   <script type="text/javascript">
+      window.onload = function(){
+         showcourses();
+      }
+   </script>
+</body>
+</html>
