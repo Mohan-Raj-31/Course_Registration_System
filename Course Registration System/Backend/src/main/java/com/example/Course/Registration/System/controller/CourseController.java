@@ -15,6 +15,7 @@ import com.example.Course.Registration.System.service.CourseService;
 @CrossOrigin(origins = "http://localhost:5500")
 public class CourseController {
 
+	// autowired
 	@Autowired
 	private CourseService courseService;
 	
